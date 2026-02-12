@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wulan Sriyani | Portofolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            scroll-behavior: smooth;
+        }
+        .glass-effect {
+            background: rgba(255, 255, 255, 0.85);
+            backdrop-filter: blur(12px);
+            border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+        }
+        .hero-gradient {
+            background: linear-gradient(135deg, #fff5f0 0%, #fef2f2 100%);
+        }
+        .card-hover:hover {
+            transform: translateY(-8px);
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+        }
+        .skill-tag {
+            background: #ffffff;
+            border: 1px solid #e5e7eb;
+            padding: 0.5rem 1.25rem;
+            border-radius: 9999px;
+            font-size: 0.875rem;
+            font-weight: 500;
+            transition: all 0.3s;
+        }
+        .skill-tag:hover {
+            background: #ea580c;
+            color: white;
+            border-color: #ea580c;
+        }
+        section {
+            padding-top: 6rem;
+            padding-bottom: 6rem;
+        }
+        .profile-frame {
+            position: relative;
+            z-index: 1;
+        }
+        .profile-frame::before {
+            content: '';
+            position: absolute;
+            top: 20px;
+            left: 20px;
+            right: -20px;
+            bottom: -20px;
+            border: 2px solid #ea580c;
+            border-radius: 1.5rem;
+            z-index: -1;
+        }
+    </style>
+</head>
+<body class="bg-white text-gray-800">
+
+    <!-- Header / Navigasi -->
+    <nav class="fixed w-full z-50 glass-effect">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16 items-center">
+                <div class="text-2xl font-bold bg-gradient-to-r from-orange-600 to-red-500 bg-clip-text text-transparent">WULAN.</div>
+                <div class="hidden md:flex space-x-8">
+                    <a href="#home" class="font-medium hover:text-orange-600 transition">Beranda</a>
+                    <a href="#about" class="font-medium hover:text-orange-600 transition">Tentang</a>
+                    <a href="#skills" class="font-medium hover:text-orange-600 transition">Keahlian</a>
+                    <a href="#portfolio" class="font-medium hover:text-orange-600 transition">Karya</a>
+                    <a href="#contact" class="bg-orange-600 text-white px-5 py-2 rounded-full font-semibold hover:bg-orange-700 transition">Kontak</a>
+                </div>
+                <div class="md:hidden">
+                    <button id="mobile-menu-button" class="text-gray-600 focus:outline-none">
+                        <i class="fas fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-b px-4 pt-2 pb-4 space-y-1 shadow-lg">
+            <a href="#home" class="block px-3 py-3 hover:bg-orange-50 rounded-xl">Beranda</a>
+            <a href="#about" class="block px-3 py-3 hover:bg-orange-50 rounded-xl">Tentang</a>
+            <a href="#skills" class="block px-3 py-3 hover:bg-orange-50 rounded-xl">Keahlian</a>
+            <a href="#portfolio" class="block px-3 py-3 hover:bg-orange-50 rounded-xl">Karya</a>
+            <a href="#contact" class="block px-3 py-3 text-orange-600 font-bold">Kontak</a>
+        </div>
+    </nav>
+
+    <!-- 2. Beranda (Home) -->
+    <section id="home" class="hero-gradient min-h-screen flex items-center pt-24 md:pt-0">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 grid md:grid-cols-2 gap-16 items-center">
+            <div class="order-2 md:order-1 text-center md:text-left">
+                <div class="inline-block px-4 py-1 bg-orange-100 text-orange-700 rounded-full text-sm font-bold mb-6">
+                    ✨ TikTok Affiliate Expert
+                </div>
+                <h1 class="text-5xl md:text-7xl font-bold text-gray-900 mb-6 leading-tight">Wulan Sriyani</h1>
+                <p class="text-2xl text-gray-600 mb-10 font-light italic">"Hi, I'm Wulan, I like selling online! 🛍"</p>
+                <div class="flex flex-col sm:flex-row gap-4 justify-center md:justify-start">
+                    <a href="#portfolio" class="bg-gray-900 text-white px-10 py-4 rounded-2xl font-bold hover:bg-gray-800 transition shadow-lg shadow-gray-200">Lihat Portofolio</a>
+                    <a href="#contact" class="bg-white border-2 border-gray-900 px-10 py-4 rounded-2xl font-bold hover:bg-gray-50 transition">Hubungi Saya</a>
+                </div>
+            </div>
+            <div class="order-1 md:order-2 flex justify-center">
+                <div class="profile-frame">
+                    <div class="w-72 h-72 md:w-96 md:h-[480px] rounded-[2rem] overflow-hidden shadow-2xl bg-white ring-8 ring-white">
+                        <!-- Menggunakan Direct Link Google Drive -->
+                        <img src="https://lh3.googleusercontent.com/d/1g8sjYVdNJr4sBF7hLZupWekUqbN5LHja" 
+                             alt="Wulan Sriyani" 
+                             class="w-full h-full object-cover"
+                             onerror="this.src='https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&q=80&w=800'">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. Tentang Saya (About Me) -->
+    <section id="about" class="bg-white">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold mb-4">Tentang Saya</h2>
+                <div class="h-1.5 w-16 bg-orange-600 mx-auto rounded-full"></div>
+            </div>
+            
+            <div class="prose prose-lg text-gray-600 mx-auto text-center md:text-left">
+                <p class="mb-8 leading-relaxed text-xl">
+                    Halo! Saya adalah siswi <strong>SMAN 1 Subang</strong> yang memiliki passion besar dalam dunia wirausaha digital. Sebagai seorang <strong>Affiliate TikTok</strong>, saya mendedikasikan waktu saya untuk mempelajari tren pasar dan strategi konten yang efektif.
+                </p>
+                
+                <div class="grid md:grid-cols-2 gap-10 mt-12 text-left">
+                    <div class="bg-orange-50 p-8 rounded-3xl">
+                        <h3 class="text-orange-800 font-bold mb-3 flex items-center"><i class="fas fa-music mr-3"></i> Hobi & Inspirasi</h3>
+                        <p class="text-gray-700 text-sm">Mendengarkan musik adalah cara saya untuk mengekspresikan perasaan dan menenangkan pikiran di tengah kesibukan berjualan online.</p>
+                    </div>
+                    <div class="bg-red-50 p-8 rounded-3xl">
+                        <h3 class="text-red-800 font-bold mb-3 flex items-center"><i class="fas fa-rocket mr-3"></i> Visi Masa Depan</h3>
+                        <p class="text-gray-700 text-sm">Membangun ekosistem bisnis online yang jujur dan disiplin guna menciptakan peluang di era ekonomi digital.</p>
+                    </div>
+                </div>
+
+                <div class="mt-12 border-l-4 border-orange-600 pl-8 text-left">
+                    <h3 class="font-bold text-gray-900 mb-4">Pendidikan</h3>
+                    <div class="space-y-4">
+                        <div>
+                            <span class="text-orange-600 font-bold">Sekarang</span>
+                            <p class="font-semibold text-gray-800">SMA Negeri 1 Subang</p>
+                        </div>
+                        <div>
+                            <span class="text-gray-400 font-bold">Sebelumnya</span>
+                            <p class="text-gray-700">SMP Negeri 2 Tanjungsiang & SDN Tegal Tangkolo II</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. Keahlian -->
+    <section id="skills" class="bg-gray-50">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-2 gap-16 items-center">
+                <div>
+                    <h2 class="text-4xl font-bold mb-6">Keahlian Utama</h2>
+                    <p class="text-gray-600 mb-8 text-lg">Menggabungkan kreativitas visual dengan manajemen waktu yang disiplin untuk hasil kerja maksimal.</p>
+                    <div class="space-y-6">
+                        <div>
+                            <div class="flex justify-between mb-2">
+                                <span class="font-bold">Video Editing (Capcut)</span>
+                                <span class="text-orange-600 font-bold">90%</span>
+                            </div>
+                            <div class="w-full bg-gray-200 h-3 rounded-full overflow-hidden">
+                                <div class="bg-orange-600 h-full w-[90%] rounded-full"></div>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between mb-2">
+                                <span class="font-bold">Online Selling & Affiliate</span>
+                                <span class="text-orange-600 font-bold">85%</span>
+                            </div>
+                            <div class="w-full bg-gray-200 h-3 rounded-full overflow-hidden">
+                                <div class="bg-orange-600 h-full w-[85%] rounded-full"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="grid grid-cols-2 gap-4">
+                    <div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-100 flex flex-col items-center text-center">
+                        <i class="fas fa-clock text-3xl text-orange-500 mb-4"></i>
+                        <span class="font-bold">Manajemen Waktu</span>
+                    </div>
+                    <div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-100 flex flex-col items-center text-center">
+                        <i class="fas fa-shield-alt text-3xl text-orange-500 mb-4"></i>
+                        <span class="font-bold">Jujur & Disiplin</span>
+                    </div>
+                    <div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-100 flex flex-col items-center text-center">
+                        <i class="fas fa-users text-3xl text-orange-500 mb-4"></i>
+                        <span class="font-bold">Kerja Sama Tim</span>
+                    </div>
+                    <div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-100 flex flex-col items-center text-center">
+                        <i class="fas fa-check-circle text-3xl text-orange-500 mb-4"></i>
+                        <span class="font-bold">Tanggung Jawab</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5 & 6. Karya & Pengalaman -->
+    <section id="portfolio" class="bg-white">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold mb-4">Portofolio & Pengalaman</h2>
+                <div class="h-1.5 w-16 bg-orange-600 mx-auto rounded-full"></div>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Proyek 1 -->
+                <div class="group border rounded-3xl p-6 hover:border-orange-200 transition bg-white card-hover">
+                    <div class="w-14 h-14 bg-orange-100 text-orange-600 rounded-2xl flex items-center justify-center mb-6 text-2xl group-hover:bg-orange-600 group-hover:text-white transition">
+                        <i class="fab fa-tiktok"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Tiktok Affiliate</h3>
+                    <p class="text-gray-500 text-sm mb-6">Membangun konten review produk yang menghasilkan konversi penjualan tinggi melalui TikTok Shop.</p>
+                </div>
+
+                <!-- Proyek 2 -->
+                <div class="group border rounded-3xl p-6 hover:border-orange-200 transition bg-white card-hover">
+                    <div class="w-14 h-14 bg-orange-100 text-orange-600 rounded-2xl flex items-center justify-center mb-6 text-2xl group-hover:bg-orange-600 group-hover:text-white transition">
+                        <i class="fas fa-video"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Content Creator</h3>
+                    <p class="text-gray-500 text-sm mb-6">Menggunakan Capcut untuk menciptakan video berdurasi pendek dengan transisi estetik.</p>
+                </div>
+
+                <!-- Pengalaman -->
+                <div class="group border rounded-3xl p-6 hover:border-orange-200 transition bg-orange-600 text-white card-hover shadow-xl shadow-orange-100">
+                    <div class="w-14 h-14 bg-white/20 rounded-2xl flex items-center justify-center mb-6 text-2xl">
+                        <i class="fas fa-heartbeat"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-1">PMR Member</h3>
+                    <p class="text-orange-100 text-sm mb-2 font-bold italic">SMPN 2 Tanjungsiang</p>
+                    <p class="text-orange-50 text-xs">Melatih kepemimpinan dan rasa kemanusiaan melalui organisasi Palang Merah Remaja.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. Kontak (Contact) -->
+    <section id="contact" class="bg-gray-900 text-white py-24">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="bg-gray-800 rounded-[3rem] p-8 md:p-16 flex flex-col md:flex-row gap-16">
+                <div class="md:w-1/2">
+                    <h2 class="text-4xl font-bold mb-6">Mari Berkolaborasi!</h2>
+                    <p class="text-gray-400 mb-10 text-lg">Jika Anda tertarik untuk mempromosikan produk atau mendiskusikan seputar dunia affiliate, hubungi saya kapan saja.</p>
+                    
+                    <div class="space-y-6">
+                        <a href="https://wa.me/6282119322306" target="_blank" class="flex items-center group">
+                            <div class="w-12 h-12 bg-green-500/20 text-green-500 rounded-xl flex items-center justify-center mr-4 group-hover:bg-green-500 group-hover:text-white transition">
+                                <i class="fab fa-whatsapp text-xl"></i>
+                            </div>
+                            <div>
+                                <p class="text-xs text-gray-500 font-bold uppercase tracking-wider">WhatsApp</p>
+                                <p class="font-bold">0821-1932-2306</p>
+                            </div>
+                        </a>
+                        <a href="https://instagram.com/wwuls_" target="_blank" class="flex items-center group">
+                            <div class="w-12 h-12 bg-pink-500/20 text-pink-500 rounded-xl flex items-center justify-center mr-4 group-hover:bg-pink-500 group-hover:text-white transition">
+                                <i class="fab fa-instagram text-xl"></i>
+                            </div>
+                            <div>
+                                <p class="text-xs text-gray-500 font-bold uppercase tracking-wider">Instagram</p>
+                                <p class="font-bold">@wwuls_</p>
+                            </div>
+                        </a>
+                        <a href="mailto:wulansriyani09@gmail.com" class="flex items-center group">
+                            <div class="w-12 h-12 bg-blue-500/20 text-blue-500 rounded-xl flex items-center justify-center mr-4 group-hover:bg-blue-500 group-hover:text-white transition">
+                                <i class="fas fa-envelope text-xl"></i>
+                            </div>
+                            <div>
+                                <p class="text-xs text-gray-500 font-bold uppercase tracking-wider">Email</p>
+                                <p class="font-bold">wulansriyani09@gmail.com</p>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+                <div class="md:w-1/2 bg-white rounded-3xl p-8 text-gray-900">
+                    <form onsubmit="event.preventDefault(); alert('Terima kasih, pesan Anda telah terkirim!');">
+                        <div class="mb-6">
+                            <label class="block font-bold mb-2">Nama</label>
+                            <input type="text" class="w-full bg-gray-50 border-none rounded-xl px-4 py-3 focus:ring-2 focus:ring-orange-500 outline-none" placeholder="Masukkan nama Anda">
+                        </div>
+                        <div class="mb-6">
+                            <label class="block font-bold mb-2">Email</label>
+                            <input type="email" class="w-full bg-gray-50 border-none rounded-xl px-4 py-3 focus:ring-2 focus:ring-orange-500 outline-none" placeholder="alamat@email.com">
+                        </div>
+                        <div class="mb-8">
+                            <label class="block font-bold mb-2">Pesan</label>
+                            <textarea rows="4" class="w-full bg-gray-50 border-none rounded-xl px-4 py-3 focus:ring-2 focus:ring-orange-500 outline-none" placeholder="Tulis pesan singkat..."></textarea>
+                        </div>
+                        <button class="w-full bg-orange-600 text-white font-bold py-4 rounded-2xl hover:bg-orange-700 transition shadow-lg shadow-orange-200">Kirim Pesan Sekarang</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 8. Footer -->
+    <footer class="py-12 border-t border-gray-100">
+        <div class="max-w-6xl mx-auto px-4 text-center">
+            <p class="font-bold text-gray-900 mb-2 uppercase tracking-widest">Wulan Sriyani</p>
+            <p class="text-gray-500 text-sm">&copy; 2026. Dibuat dengan semangat digital. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Menu navigasi mobile
+        const btn = document.getElementById('mobile-menu-button');
+        const menu = document.getElementById('mobile-menu');
+
+        btn.addEventListener('click', () => {
+            menu.classList.toggle('hidden');
+        });
+
+        // Menutup menu saat link diklik
+        document.querySelectorAll('#mobile-menu a').forEach(link => {
+            link.addEventListener('click', () => {
+                menu.classList.add('hidden');
+            });
+        });
+    </script>
+</body>
+</html>
